@@ -1,0 +1,74 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+:root{
+    --bgColor: white;
+    --textColor: black;
+}
+.dark{
+     --bgColor: rgb(43, 21, 21);
+    --textColor: white;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: var(--bgColor);
+    transition: 0.3s;
+}
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+section .darkmodeWrapper{
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+section .darkmodeWrapper h2{
+    font-size: 70px;
+    color: var(--textColor);
+}
+p{
+    color: var(--textColor);
+}
+section .darkmodeWrapper button{
+    width: 40px;
+    height: 40px;
+    border: none;
+    cursor: pointer;
+    overflow: hidden;
+}
+.dark section .darkmodeWrapper button span.sunIcon{
+    margin-top: -40px;
+}
+section .darkmodeWrapper button span{
+    width: 40px;
+    height: 40px;
+    display: block;
+    line-height: 40px;
+    font-size: 20px;
+}
+section .darkmodeWrapper button span.sunIcon{
+    background-color: rgb(196, 196, 11);
+    transition: 0.35s;
+}
+section .darkmodeWrapper button span.moonIcon{
+    background-color: rgb(3, 3, 45);
+    color: white;
+}
+
+.cursor{
+    width: 40px;
+    height: 40px;
+    display: block;
+    border: 1px solid black;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
